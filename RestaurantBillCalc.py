@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Python Programming for Beginners
-Restaurant Calculator
+Restaurant Calculator for finding tips
 Created on Sat May 16 15:20:07 2026
 
 @author: Humayl Fawad
